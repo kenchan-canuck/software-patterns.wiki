@@ -18,8 +18,8 @@
 ## **Getting Started**
 
 * This repository contains sample codes in various programming languages (e.g Java, Scala, etc) to implement a variety of Software Patterns using a variety of more advanced programming linguistic features. 
-* Some features are Generic Types and nested inner classes along with popular data structures to realize a variety of Software  Patterns. 
-* Some sample software patterns are Inheritance, Composition, Association, Builder, Method Chaining, and Generic API. 
+* Many codes use Generic Types and nested inner classes along with popular data structures to realize a variety of Software  Patterns. 
+* Some of the sample software patterns are Inheritance, Composition, Association, Builder, Method Chaining, and Generic API. 
 * The experiments focus primarily on compiler-based languages (e.g. Java, Scala, C++) rather than interpreter-based languages (e.g. Python, Ruby) because there are more intricacies to pass compiler-checks with advance grammar.  
 * Also, compiler-based languages emphasize on early type check and static binding to reduce coding errors whereas interpreter-based languages (e.g. Python, Ruby, Javascript) emphasize on dynamic binding to reduce grammatical complexity and to catch coding errors at run-time. 
 * Nonetheless, there are no right answers to this topic.  
@@ -39,6 +39,7 @@
 
 * Finally, the author (and the developer) would like to share this set of sample codes with the open source community as a way to give back. 
 * However, the author does not claim to be a guru in various programming languages. The author shall neither be accountable nor be liable for any form of damage resulting from the use of these codes.
+* All the codes in this repository are and will always be under Apache 2.0 Open Source License.
 * Feel free check out the website and the GitHub wiki on a regular basis. Most importantly,
 * Please contribute your code to this repository or answer other developers' questions on this wiki!
 
