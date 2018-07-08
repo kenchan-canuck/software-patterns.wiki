@@ -46,7 +46,7 @@
 
 [FAQ Page](https://github.com/kenchan-canuck/software-patterns/wiki/FAQs)
 
-[List of Catalogs](https://github.com/kenchan-canuck/software-patterns/wiki/List_of_Catalogs)
+[List of Catalogs](https://github.com/kenchan-canuck/software-patterns/wiki/List-of-Catalogs)
 
 ## **Contact Information**
 
