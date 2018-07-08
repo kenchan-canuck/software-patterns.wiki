@@ -1,2 +1,2 @@
-# FAQs
+# List of FAQs
 
