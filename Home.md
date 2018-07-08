@@ -42,7 +42,11 @@
 * Feel free check out the website and the GitHub wiki on a regular basis. Most importantly,
 * Please contribute your code to this repository or answer other developers' questions on this wiki!
 
-* Thank you!
+* **Thank you!**
+
+[FAQ Page](https://github.com/kenchan-canuck/software-patterns/wiki/FAQs)
+
+[List of Catalogs](https://github.com/kenchan-canuck/software-patterns/wiki/List_of_Catalogs)
 
 ## **Contact Information**
 
