@@ -1,4 +1,4 @@
-# ** Welcome to the Ken's Software Patterns Wiki!**
+**# Welcome to the Ken's Software Patterns Wiki!**
 
 ## **Objectives**
 
@@ -9,8 +9,8 @@
 
 * YOUR CONTRIBUTIONS ARE MOST WELCOME!
 * Feel free to contribute your code to this repository or to answer other developers' questions on this wiki!
-* However, the author recommends contributors to develop sample codes that are unique and more "sophisticate" than other simpler sample codes found on the Internet and other eBooks. 
-* Samples code that showed a combination of at least a few coding patterns, coding style, and best practices tend to be valuable to many developers. 
+* However, the primary author and developer recommends contributors to develop sample codes that are unique and more "sophisticate" than other simpler sample codes found on the Internet and eBooks. 
+* Sample codes that show a combination of at least a few coding patterns, coding style, and best practices tend to be valuable to many developers. 
 * With a bigger catalog of quality sample codes, many developers will be able to solve their problems faster and to build their software faster and better as well. 
 * The benefit of code sharing is to put theory into practice. 
 * Sample codes often demonstrate the practicality of leveraging advanced programming linguistic features and common Software Patterns that can increase programming efficiency through code reuse and faster debugging. 
@@ -40,8 +40,8 @@
 * Finally, the author (and the developer) would like to share this set of sample codes with the open source community as a way to give back. 
 * However, the author does not claim to be a guru in various programming languages. The author shall neither be accountable nor be liable for any form of damage resulting from the use of these codes.
 * All the codes in this repository are and will always be under Apache 2.0 Open Source License.
-* Feel free check out the website and the GitHub wiki on a regular basis. Most importantly,
-* Please contribute your code to this repository or answer other developers' questions on this wiki!
+* Feel free check out the website and the GitHub wiki on a regular basis. 
+* Most importantly, please contribute your code to this repository or answer other developers' questions on this wiki!
 
 * **Thank you!**
 
