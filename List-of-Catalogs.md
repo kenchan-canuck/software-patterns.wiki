@@ -12,3 +12,33 @@
 * subclasses-builders-with-generic-methods-wildcard-subtyping
 * subtyping-with-wildcard-capture-helpers
 * wildcard-subtyping-and-subclass-with-collections
+
+# In Scala
+
+TBD
+
+
+In Kotlin
+
+TBD
+
+
+# In C++
+
+TBD
+
+
+# In Python
+
+TBD
+
+
+# In Ruby
+
+TBD
+
+
+# In GO
+
+TBD
+
