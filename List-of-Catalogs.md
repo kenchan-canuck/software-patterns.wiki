@@ -4,6 +4,7 @@
 * generic-and-subtyping-with-collections
 * generic-builders-recursive-types
 * generic-methods-with-subclasses-builders-subtyping
+* lambda-with-generic-types
 * method-chain-with-generics
 * method-override-overload-covariant
 * mutual-dependent-generics
