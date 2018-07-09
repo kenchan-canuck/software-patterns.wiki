@@ -9,7 +9,7 @@
 
 * YOUR CONTRIBUTIONS ARE MOST WELCOME!
 * Feel free to contribute your code to this repository or to answer other developers' questions on this wiki!
-* However, the primary author and developer recommends contributors to develop sample codes that are unique and more "sophisticate" than other simpler sample codes found on the Internet and eBooks. 
+* However, the primary author and developer recommends all contributors to develop sample codes that are unique and more "sophisticate" than other simpler sample codes found on the Internet and eBooks. 
 * Sample codes that show a combination of at least a few coding patterns, coding style, and best practices tend to be valuable to many developers. 
 * With a bigger catalog of quality sample codes, many developers will be able to solve their problems faster and to build their software faster and better as well. 
 * The benefit of code sharing is to put theory into practice. 
