@@ -37,8 +37,8 @@
 
 ## **Remarks**
 
-* Finally, the author (and the developer) would like to share this set of sample codes with the open source community as a way to give back. 
-* However, the author does not claim to be a guru in various programming languages. The author shall neither be accountable nor be liable for any form of damage resulting from the use of these codes.
+* Finally, the primary author and developer would like to share this set of sample codes with the open source community as a way to give back. 
+* However, he does not claim to be a guru in various programming languages. All the contributors shall neither be accountable nor be liable for any form of damage resulting from the use of these codes.
 * All the codes in this repository are and will always be under Apache 2.0 Open Source License.
 * Feel free check out the website and the GitHub wiki on a regular basis. 
 * Most importantly, please contribute your code to this repository or answer other developers' questions on this wiki!
