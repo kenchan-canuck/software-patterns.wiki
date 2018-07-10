@@ -25,7 +25,7 @@
 * Nonetheless, there are no right or wrong answers in this topic. Instead of blindly following the herd (e.g. everyone uses python and it is hot), truly experienced software developers or architects simply needs to know what they need to accomplish and use the right tools to get the job done.  
 * Having said that, the author would like to leave the debate on the pros and cons of compiler-based versus interpreter-based languages to the open source community to explore.
 * These codes are by no means optimized. They should be used as personal programming references only. 
-* Although all the sample codes should be compilable and executable, a developer should not copy or cut and paste the code as is. 
+* Although all the sample codes should be compilable and executable, a developer should not copy or cut and paste the code as is into his/her own code. 
 * The sample codes also include some sample erroneous programming expressions and statements to give a developer different perspectives on the experiment. 
 * These errors also serve as "exercises" for a developer to see if he or she understands the intricacies and the pitfalls of that linguistic feature. 
 
