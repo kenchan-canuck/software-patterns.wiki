@@ -9,7 +9,7 @@
 
 * YOUR CONTRIBUTIONS ARE MOST WELCOME!
 * Feel free to contribute your code to this repository or to answer other developers' questions on this wiki!
-* However, the primary author and developer recommends all contributors to develop sample codes that are unique and more "sophisticate" than other simpler sample codes found on the Internet and eBooks. 
+* However, the primary author and developer recommends all the contributors to develop sample codes that are unique and more "sophisticate" than other simpler sample codes found on the Internet and eBooks. 
 * Sample codes that show a combination of at least a few coding patterns, coding style, and best practices tend to be valuable to many developers. 
 * With a bigger catalog of quality sample codes, many developers will be able to solve their problems faster and to build their software faster and better as well. 
 * The benefit of code sharing is to put theory into practice. 
@@ -17,9 +17,9 @@
  
 ## **Getting Started**
 
-* This repository contains sample codes in various programming languages (e.g Java, Scala, etc) to implement a variety of Software Patterns using a variety of more advanced programming linguistic features. 
+* This repository contains sample codes in various programming languages (e.g Java, Scala, Kotlin, C++, Python, Ruby, Go, and etc) to implement a variety of Software Patterns using a variety of more advanced programming linguistic features. 
 * Many codes use Generic Types and nested inner classes along with popular data structures to realize a variety of Software  Patterns. 
-* Some of the sample software patterns are Inheritance, Composition, Association, Builder, Method Chaining, and Generic API. 
+* Some of the sample software patterns are Inheritance, Composition, Association, Builder, Method Chaining, Anonymous Classes, Lambda and Functional Interface, and Generic API. 
 * The experiments focus primarily on compiler-based languages (e.g. Java, Scala, C++) rather than interpreter-based languages (e.g. Python, Ruby) because there are more intricacies to pass compiler-checks with advance grammar.  
 * Also, compiler-based languages emphasize on early type check and static binding to reduce coding errors whereas interpreter-based languages (e.g. Python, Ruby, Javascript) emphasize on dynamic binding to reduce grammatical complexity and to catch coding errors at run-time. 
 * Nonetheless, there are no right answers to this topic.  
@@ -48,6 +48,8 @@
 [FAQ Page](https://github.com/kenchan-canuck/software-patterns/wiki/FAQs)
 
 [List of Catalogs](https://github.com/kenchan-canuck/software-patterns/wiki/List-of-Catalogs)
+
+[List of Contributors](https://github.com/kenchan-canuck/software-patterns/wiki/List-of-Contributors)
 
 ## **Contact Information**
 
