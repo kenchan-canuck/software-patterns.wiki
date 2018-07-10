@@ -1,4 +1,4 @@
-**# Welcome to the Ken's Software Patterns Wiki!**
+# **Welcome to the Ken's Software Patterns Wiki!** 
 
 ## **Objectives**
 
