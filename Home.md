@@ -22,8 +22,8 @@
 * Some of the sample software patterns are Inheritance, Composition, Association, Builder, Method Chaining, Anonymous Classes, Lambda and Functional Interface, and Generic API. 
 * The experiments focus primarily on compiler-based languages (e.g. Java, Scala, C++) rather than interpreter-based languages (e.g. Python, Ruby) because there are more intricacies to pass compiler-checks with advance grammar.  
 * Also, compiler-based languages emphasize on early type check and static binding to reduce coding errors whereas interpreter-based languages (e.g. Python, Ruby, Javascript) emphasize on dynamic binding to reduce grammatical complexity and to catch coding errors at run-time. 
-* Nonetheless, there are no right answers to this topic.  
-* The author would like to leave the debate on the pros and cons of compiler-based versus interpreter-based languages to the open source community to explore.
+* Nonetheless, there are no right or wrong answers in this topic. Instead of blindly following the herd (e.g. everyone uses python and it is hot), truly experienced software developers or architects simply needs to know what they need to accomplish and use the right tools to get the job done.  
+* Having said that, the author would like to leave the debate on the pros and cons of compiler-based versus interpreter-based languages to the open source community to explore.
 * These codes are by no means optimized. They should be used as personal programming references only. 
 * Although all the sample codes should be compilable and executable, a developer should not copy or cut and paste the code as is. 
 * The sample codes also include some sample erroneous programming expressions and statements to give a developer different perspectives on the experiment. 
