@@ -2,7 +2,7 @@
 
 ## **Objectives**
 
-* The primary author and developer creates this open source code repository to maintain a catalog of sample implementations of software patterns in the open source community.  
+* The primary author and developer created this open source code repository to maintain a catalog of sample implementations of software patterns in the open source community.  
 * He wants to encourage other developers to share their sample codes that may demonstrate a programming pattern, style, best practices, or their interpretation of a design pattern or an architecture pattern.
 
 ## **Rationale**
