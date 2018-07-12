@@ -2,14 +2,15 @@
 
 ## **Objectives**
 
-* The primary author and developer created this open source code repository and wiki, so the open source community would benefit from a comprehensive catalog of sample implementations of software patterns in the most popular Object-oriented languages (e.g. Java, Scala, Kotlin, Swift, C++, C#, Go, Python, Ruby, and etc)
+* The primary author and developer created this open source code repository and wiki, so the open source community would benefit from a comprehensive catalog of sample (reference) implementations of software patterns in the most popular Object-oriented languages (e.g. Java, Scala, Kotlin, Swift, C++, C#, Go, Python, Ruby, and etc)
 * He used the term "Software Patterns" to describe artifacts such as programming patterns, style, best practices, design patterns (Gang of Four), or architectural patterns that are very useful to experienced developers.
 
 
 ## **Motivations**
 
-* If Software Patterns are used properly, they tend to make our code more concise (fewer lines of codes), to avoid re-invent the wheels (reuse), to code faster, to reduce bugs, and to increase run-time performance.
-* As an active developer, he was frustrated with random sample codes on the Internet (e.g. academic web pages, stackoverflow, developer blogs). Although he usually found some good quality answers on the Internet, it often took a lot longer than he would like.
+* If Software Patterns are used properly, they tend to make their codes more concise (fewer lines of codes), to avoid re-invent the wheels (reuse), to code faster, to reduce bugs, and to increase run-time performance.
+* As an active developer, he was frustrated with random sample codes on the Internet (e.g. academic web pages, stackoverflow, developer blogs). 
+* Although he usually found some good quality answers on the Internet, it often took a lot longer than he would like. He also could not find any sites that have a comprehensive set of sample codes for reference.
 * By having a centralized repository and wiki that contains a variety of working examples, he believes many developers like himself will be able to speed up the coding effort.
 * He wants to encourage other developers to share their sample codes that may demonstrate a programming pattern, style, best practices, or their interpretation of a design pattern or an architecture pattern.
 * With your help, this repository might become one of the most comprehensive "Software Pattern" Reference Code Repositories on the Internet some day! 
