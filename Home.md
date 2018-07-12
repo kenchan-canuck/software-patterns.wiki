@@ -8,7 +8,6 @@
 ## **Rationale**
 
 * YOUR CONTRIBUTIONS ARE MOST WELCOME!
-* Feel free to contribute your code to this repository or to answer other developers' questions on this wiki!
 * However, the primary author and developer recommends all the contributors to develop sample codes that are unique and more "sophisticate" than other simpler sample codes found on the Internet and eBooks. 
 * Sample codes that show a combination of at least a few coding patterns, coding style, and best practices tend to be valuable to many developers. 
 * With a bigger catalog of quality sample codes, many developers will be able to solve their problems faster and to build their software faster and better as well. 
@@ -29,11 +28,22 @@
 * The sample codes also include some sample erroneous programming expressions and statements to give a developer different perspectives on the experiment. 
 * These errors also serve as "exercises" for a developer to see if he or she understands the intricacies and the pitfalls of that linguistic feature. 
 
-## **Guidelines**
+
+## **Guidelines to Play**
 
 * It is highly recommended for a developer to play/experiment with these codes, in order to learn/understand the pattern and the application of them. 
 * A developer should not copy or cut and paste the code as is into his/her own code, instead he or she should develop his or her own optimized version based on his/her interpretation of the sample codes.
 * To practice good coding hygiene, please compile your sample code and run your unit tests successfully (e.g. with no error) before you submit (push) :)
+
+
+## **Guidelines to Contribute**
+
+* Feel free to contribute to our projects!
+* You may choose to provide your feedback through email or FAQ to improve our existing sample codes
+* You may choose to extend our sample codes of the existing software patterns
+* You may choose to add your own sample codes of a new software pattern
+* You may choose to answer other developers' questions on this wiki!
+
 
 ## **Remarks**
 
