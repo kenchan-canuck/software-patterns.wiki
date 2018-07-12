@@ -45,11 +45,17 @@
 
 * **Thank you!**
 
+
+## Links to Other Pages
+
+[GitHub Repository](https://github.com/kenchan-canuck/software-patterns)
+
 [FAQ Page](https://github.com/kenchan-canuck/software-patterns/wiki/FAQs)
 
 [List of Catalogs](https://github.com/kenchan-canuck/software-patterns/wiki/List-of-Catalogs)
 
 [List of Contributors](https://github.com/kenchan-canuck/software-patterns/wiki/List-of-Contributors)
+
 
 ## **Contact Information**
 
