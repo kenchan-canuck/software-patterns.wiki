@@ -31,9 +31,11 @@
 
 ## **Guidelines to Play**
 
-* It is highly recommended for a developer to play/experiment with these codes, in order to learn/understand the pattern and the application of them. 
-* A developer should not copy or cut and paste the code as is into his/her own code, instead he or she should develop his or her own optimized version based on his/her interpretation of the sample codes.
-* To practice good coding hygiene, please compile your sample code and run your unit tests successfully (e.g. with no error) before you submit (push) :)
+* It is highly recommended for a developer to play/experiment with these codes, in order to learn/understand the pattern and the application of them.
+* Just clone or download the code onto your local computer.  Pick one of the pattern directory.  Follow the instructions in the README.txt to compile the code and run.
+* A developer may choose to modify the local copy of the code to experiment with other linguistic combinations.
+* However, a developer should not copy or cut and paste the code as is into his/her own project code, instead he or she should develop his or her own optimized version based on his/her interpretation of the sample codes.
+
 
 
 ## **Guidelines to Contribute**
@@ -43,6 +45,7 @@
 * You may choose to extend our sample codes of the existing software patterns
 * You may choose to add your own sample codes of a new software pattern
 * You may choose to answer other developers' questions on this wiki!
+* To practice good coding hygiene, please compile your sample code and run your unit tests successfully (e.g. with no error) before you submit (push) :)
 
 
 ## **Remarks**
