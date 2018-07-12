@@ -48,7 +48,7 @@
 
 ## Links to Other Pages
 
-[GitHub Repository](https://github.com/kenchan-canuck/software-patterns)
+[GitHub Code Repository](https://github.com/kenchan-canuck/software-patterns)
 
 [FAQ Page](https://github.com/kenchan-canuck/software-patterns/wiki/FAQs)
 
