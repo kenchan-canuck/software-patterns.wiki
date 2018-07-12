@@ -8,7 +8,7 @@
 
 ## **Motivations**
 
-* If Software Patterns are used properly, they tend to make our code more concise (fewer lines of codes), to avoid re-invent the wheels, to reduce bugs, and to increase run-time performance.
+* If Software Patterns are used properly, they tend to make our code more concise (fewer lines of codes), to avoid re-invent the wheels (reuse), to code faster, to reduce bugs, and to increase run-time performance.
 * As an active developer, he was frustrated with random sample codes on the Internet (e.g. academic web pages, stackoverflow, developer blogs). Although he usually found some good quality answers on the Internet, it often took a lot longer than he would like.
 * By having a centralized repository and wiki that contains a variety of working examples, he believes many developers like himself will be able to speed up the coding effort.
 * He wants to encourage other developers to share their sample codes that may demonstrate a programming pattern, style, best practices, or their interpretation of a design pattern or an architecture pattern.
