@@ -2,7 +2,7 @@
 
 ## **Objectives**
 
-* The primary author and developer created this open source code repository and wiki, so the open source community would benefit from a comprehensive catalog of sample implementations of software patterns in the most popular Object-oriented languages
+* The primary author and developer created this open source code repository and wiki, so the open source community would benefit from a comprehensive catalog of sample implementations of software patterns in the most popular Object-oriented languages (e.g. Java, Scala, Kotlin, Swift, C++, C#, Go, Python, Ruby, and etc)
 * He used the term "Software Patterns" to describe artifacts such as programming patterns, style, best practices, design patterns (Gang of Four), or architectural patterns that are very useful to experienced developers.
 
 
