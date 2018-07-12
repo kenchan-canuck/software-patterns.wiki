@@ -31,9 +31,9 @@
 
 ## **Guidelines to Play**
 
-* It is highly recommended for a developer to play/experiment with these codes, in order to learn/understand the pattern and the application of them.
-* Just clone or download the code onto your local computer.  Pick one of the pattern directory.  Follow the instructions in the README.txt to compile the code and run.
-* A developer may choose to modify the local copy of the code to experiment with other linguistic combinations.
+* It is highly recommended for a developer to play or to experiment with these codes, in order to learn/understand the pattern and the application of them.
+* Just clone or download the code onto his or her local computer.  Pick one of the pattern directories.  Follow the instructions in the README.txt to compile the code and to run the generated executable(s).
+* A developer may choose to modify his or her local copy of the code to experiment with other linguistic combinations.
 * However, a developer should not copy or cut and paste the code as is into his/her own project code, instead he or she should develop his or her own optimized version based on his/her interpretation of the sample codes.
 
 
