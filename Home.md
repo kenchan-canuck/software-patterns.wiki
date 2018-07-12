@@ -63,6 +63,6 @@
 * Organization: Timeleap Inc.
 * Location: Toronto, Ontario, Canada
 * Website: https://www.timeleap.com
-* Github Repo: https://github.com/kenchan-canuck/software-patterns
+* GitHub Repository: https://github.com/kenchan-canuck/software-patterns
 * Email: ken@timeleap.com
 * Date Created: July 1, 2018 (Canada National Day)
