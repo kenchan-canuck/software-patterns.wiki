@@ -2,26 +2,26 @@
 
 ## **Objectives**
 
-* The primary author and developer created this open source code repository and wiki, so the open source community would benefit from a comprehensive catalog of sample (reference) implementations of software patterns in the most popular Object-oriented languages (e.g. Java, Scala, Kotlin, Swift, C++, C#, Go, Python, Ruby, and etc)
+* The primary author and developer created this open source code repository and wiki, so that the open source community would benefit from a comprehensive catalog of sample (reference) implementations of software patterns in the most popular object-oriented languages (e.g. Java, Scala, Kotlin, Swift, C++, C#, Go, Python, Ruby, and etc)
 * He used the term "Software Patterns" to describe artifacts such as programming patterns, style, best practices, design patterns (Gang of Four), or architectural patterns that are very useful to experienced developers.
 
 
 ## **Motivations**
 
-* If a developer uses software patterns properly in his or her code, he or she would be able to make the code more concise (fewer lines of codes), to avoid re-invent the wheels (reuse), to code faster, to reduce bugs, and to increase run-time performance.
-* As an active developer, the primary developer was frustrated with random sample codes on the Internet (e.g. academic web pages, stackoverflow, developer blogs).
-* Although he usually found some good quality answers on the Internet, it often took a lot longer than he would like. He also could not find any sites that have a comprehensive set of sample codes for reference.
+* If a developer uses software patterns properly in his/her code, he/she would be able to make the code more concise (fewer lines of codes), to avoid re-inventing the wheel (reuse), to code faster, to reduce bugs, and to increase run-time performance.
+* As an active coder, the primary developer was frustrated with random sample codes on the Internet (e.g. academic web pages, stackoverflow, developer blogs).
+* Although he usually found some good quality answers on the Internet, it often took a lot longer than he would like. He also could not find any sites that had a comprehensive set of compilable sample codes for reference.
 * By having a centralized repository and wiki that contains a variety of working examples, he believes many developers like himself will be able to speed up their coding effort.
-* He wants to encourage other developers to share their sample codes that may demonstrate a programming pattern, style, best practices, or their interpretation of a design pattern or an architecture pattern.
+* He wants to encourage other developers to share their sample codes that may demonstrate a programming pattern, style, best practices, or their interpretation of a design pattern or architecture pattern.
 * With your help, this repository might become one of the most comprehensive "Software Pattern" Reference Code Repositories on the Internet some day! 
 
 
 ## **Benefits**
 
 * YOUR CONTRIBUTIONS ARE MOST WELCOME!
-* However, the primary author and developer recommends all the contributors to develop sample codes that are unique and more "sophisticate" than other simpler sample codes found on the Internet and eBooks. 
+* However, the primary author and developer recommends all the contributors to develop sample codes that are unique and more "sophisticated" than other simpler sample codes found on the Internet and eBooks. 
 * Sample codes that show a combination of at least a few coding patterns, coding style, and best practices tend to be valuable to many developers. 
-* With a bigger catalog of quality sample codes, many developers will be able to solve their problems faster and to build their software faster and better as well. 
+* With a bigger catalog of quality sample codes, many developers would be able to solve their problems faster and build their software faster and better as well. 
 * The benefit of code sharing is to put theory into practice. 
 * Sample codes often demonstrate the practicality of leveraging advanced programming linguistic features and common Software Patterns that can increase programming efficiency through code reuse and faster debugging. 
  
@@ -29,7 +29,7 @@
 ## **Getting Started**
 
 * This repository contains sample codes in various programming languages (e.g Java, Scala, Kotlin, C++, Python, Ruby, Go, and etc) to implement a variety of Software Patterns using a variety of more advanced programming linguistic features. 
-* Many code samples use Generic Types and nested inner classes along with popular data structures to realize a variety of Software  Patterns. 
+* Many code samples use Generic Types and nested classes along with popular data structures to realize a variety of Software Patterns. 
 * Some of the sample software patterns are Inheritance, Composition, Association, Builder, Method Chaining, Anonymous Classes, Lambda Expression and Functional Interface, and Generic API. 
 * The experiments focus primarily on compiler-based languages (e.g. Java, Scala, C++) rather than interpreter-based languages (e.g. Python, Ruby) because there are more intricacies to pass compiler-checks with advance grammar.  
 * Also, compiler-based languages emphasize on early type check and static binding to reduce coding errors whereas interpreter-based languages (e.g. Python, Ruby, Javascript) emphasize on dynamic binding to reduce grammatical complexity and to catch coding errors at run-time. 
