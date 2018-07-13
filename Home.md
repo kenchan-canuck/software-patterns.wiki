@@ -1,5 +1,5 @@
 # **Welcome to the Ken's Software Patterns Wiki!** 
-![](https://upload.wikimedia.org/wikipedia/commons/8/8f/Orange_lambda.svg)
+![](https://image.winudf.com/v2/image/Y29tLmFsYW5ncGllcmNlLmxhbWJkYWNhbGN1bHVzcGxheWdyb3VuZF9pY29uXzBfNjU3ODU5NjI/icon.png?w=170&fakeurl=1&type=.png)
 ## **Objectives**
 
 * The primary author and developer created this open source code repository and wiki, so that the open source community would benefit from a comprehensive catalog of sample (reference) implementations of software patterns in the most popular object-oriented languages (e.g. Java, Scala, Kotlin, Swift, C++, C#, Go, Python, Ruby, and etc)
