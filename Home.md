@@ -56,6 +56,7 @@
 * You may choose to provide your feedback through email or FAQ to improve our existing sample codes
 * You may choose to extend our sample codes of the existing software patterns
 * You may choose to add your own sample codes of a new software pattern
+* You may choose to add or update document/text files in our repository
 * You may choose to answer other developers' questions on this wiki!
 * To practice good coding hygiene, please compile your sample code and run your unit tests successfully (e.g. with no error) before you submit (push) :)
 
