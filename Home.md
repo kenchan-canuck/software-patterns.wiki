@@ -2,7 +2,7 @@
 ![](https://image.winudf.com/v2/image/Y29tLmFsYW5ncGllcmNlLmxhbWJkYWNhbGN1bHVzcGxheWdyb3VuZF9pY29uXzBfNjU3ODU5NjI/icon.png?w=170&fakeurl=1&type=.png)
 ## **Objectives**
 
-* The primary author and developer created this open source code repository and wiki, so that the open source community would benefit from a comprehensive catalog of sample (reference) implementations of software patterns in the most popular object-oriented languages (e.g. Java, Scala, Kotlin, Swift, C++, C#, Go, Python, Ruby, and etc)
+* The creator and primary developer created this open source code repository and wiki, so that the open source community would benefit from a comprehensive catalog of sample (reference) implementations of software patterns in the most popular object-oriented languages (e.g. Java, Scala, Kotlin, Swift, C++, C#, Go, Python, Ruby, and etc)
 * He used the term "Software Patterns" to describe artifacts such as programming patterns, style, best practices, design patterns (Gang of Four), or architectural patterns that are very useful to experienced developers.
 
 
@@ -19,7 +19,7 @@
 ## **Benefits**
 
 * YOUR CONTRIBUTIONS ARE MOST WELCOME!
-* However, the primary author and developer recommends all the contributors to develop sample codes that are unique and more "sophisticated" than other simpler sample codes found on the Internet and eBooks. 
+* However, the creator and primary developer recommends all the contributors to develop sample codes that are unique and more "sophisticated" than other simpler sample codes found on the Internet and eBooks. 
 * Sample codes that show a combination of at least a few coding patterns, coding style, and best practices tend to be valuable to many developers. 
 * With a bigger catalog of quality sample codes, many developers would be able to solve their problems faster and build their software faster and better as well. 
 * The benefit of code sharing is to put theory into practice. 
