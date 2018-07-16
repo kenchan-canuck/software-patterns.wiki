@@ -9,7 +9,7 @@
 ## **Motivations**
 
 * If a developer uses software patterns properly in his/her code, he/she would be able to make the code more concise (fewer lines of codes), to avoid re-inventing the wheel (reuse), to code faster, to reduce bugs, and to increase run-time performance.
-* As an active coder, the primary developer was frustrated with random sample codes on the Internet (e.g. academic web pages, stackoverflow, developer blogs).
+* As an active coder, the creator of this repository was frustrated with random sample codes on the Internet (e.g. academic web pages, stackoverflow, developer blogs).
 * Although he usually found some good quality answers on the Internet, it often took a lot longer than he would like. He also could not find any sites that had a comprehensive set of compilable sample codes for reference.
 * By having a centralized repository and a wiki that contain a variety of working examples and references, he believes many developers like himself will be able to speed up their coding effort.
 * He wants to encourage other developers to share their sample codes that may demonstrate a programming pattern, style, best practices, or their interpretation of a design pattern or architecture pattern.
@@ -19,7 +19,7 @@
 ## **Benefits**
 
 * YOUR CONTRIBUTIONS ARE MOST WELCOME!
-* However, the creator and primary developer recommends all the contributors to develop sample codes that are unique and more "sophisticated" than other simpler sample codes found on the Internet and eBooks. 
+* However, the creator of this repository recommends all the contributors to develop sample codes that are unique and more "sophisticated" than other simpler sample codes found on the Internet and eBooks. 
 * Sample codes that show a combination of at least a few coding patterns, coding style, and best practices tend to be valuable to many developers. 
 * With a bigger catalog of quality sample codes, many developers would be able to solve their problems faster and build their software faster and better as well. 
 * The benefit of code sharing is to put theory into practice. 
@@ -63,7 +63,7 @@
 
 ## **Remarks**
 
-* Finally, the creator would like to share this set of sample codes with the open source community as a way to give back. 
+* Finally, the creator of this repository would like to share this set of sample codes with the open source community as a way to give back. 
 * However, he does not claim to be a guru in various programming languages. All the contributors shall neither be accountable nor be liable for any form of damage resulting from the use of these codes.
 * All the codes in this repository are and will always be under Apache 2.0 Open Source License.
 * Feel free check out the website and the GitHub wiki on a regular basis. 
@@ -85,7 +85,7 @@
 
 ## **Contact Information**
 
-* Author and Developer: Ken Chan
+* Creator and Developer: Ken Chan
 * Organization: Timeleap Inc.
 * Location: Toronto, Ontario, Canada
 * Website: https://www.timeleap.com
