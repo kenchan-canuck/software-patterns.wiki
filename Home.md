@@ -53,8 +53,8 @@
 ## **Guidelines to Contribute**
 
 * Feel free to contribute to our projects!
-* You may choose to provide your feedback through email or FAQ to improve our existing sample codes.
-* You may choose to extend our sample codes of the existing software patterns.
+* You may choose to provide your feedback through email or FAQ to improve our existing content.
+* You may choose to enhance or to extend our existing codes
 * You may choose to add your own sample codes of a new software pattern.
 * You may choose to add or update document/text files in our repository.
 * You may choose to answer other developers' questions on this wiki!
