@@ -13,7 +13,7 @@
 * Although he usually found some good quality answers on the Internet, it often took a lot longer than he would like. He also could not find any sites that had a comprehensive set of compilable sample codes for reference.
 * By having a centralized repository and a wiki that contain a variety of working examples and references, he believes many developers like himself will be able to speed up their coding effort.
 * He wants to encourage other developers to share their sample codes that may demonstrate a programming pattern, style, best practices, or their interpretation of a design pattern or architecture pattern.
-* **With your help, this repository might become one of the most comprehensive "Software Pattern" Reference Code Repositories on the Internet some day! **
+* With your help, this repository might become one of the most comprehensive "Software Pattern" Reference Code Repositories on the Internet some day!
 
 
 ## **Benefits**
