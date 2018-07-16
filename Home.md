@@ -13,12 +13,12 @@
 * Although he usually found some good quality answers on the Internet, it often took a lot longer than he would like. He also could not find any sites that had a comprehensive set of compilable sample codes for reference.
 * By having a centralized repository and a wiki that contain a variety of working examples and references, he believes many developers like himself will be able to speed up their coding effort.
 * He wants to encourage other developers to share their sample codes that may demonstrate a programming pattern, style, best practices, or their interpretation of a design pattern or architecture pattern.
-* With your help, this repository might become one of the most comprehensive "Software Pattern" Reference Code Repositories on the Internet some day! 
+* **With your help, this repository might become one of the most comprehensive "Software Pattern" Reference Code Repositories on the Internet some day! **
 
 
 ## **Benefits**
 
-* YOUR CONTRIBUTIONS ARE MOST WELCOME!
+* This repository provides developers with fully compilable and fully working (functional with no error) sample (reference) codes for more advanced programming linguistic features and common software patterns.
 * However, the creator of this repository recommends all the contributors to develop sample codes that are unique and more "sophisticated" than other simpler sample codes found on the Internet and eBooks. 
 * Sample codes that show a combination of at least a few coding patterns, coding style, and best practices tend to be valuable to many developers. 
 * With a bigger catalog of quality sample codes, many developers would be able to solve their problems faster and build their software faster and better as well. 
