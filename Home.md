@@ -3,7 +3,7 @@
 ## **Objectives**
 
 * The creator and primary developer created this open source code repository and wiki, so that the open source community would benefit from a comprehensive catalog of sample (reference) implementations of software patterns in the most popular object-oriented languages (e.g. Java, Scala, Kotlin, Swift, C++, C#, Go, Python, Ruby, and etc)
-* He uses the term "software pattern" to represent a general, reusable solution to a commonly occurring software problem within a given context, that are very useful to experienced developers. A software pattern is a description or template for how to solve a problem that can be used in many different situations. It could be a programming best practices, a coding pattern, design pattern (Gang of Four), or architectural pattern.
+* He uses the term "software pattern" to represent a general reusable solution to a commonly occurring software problem within a given context, that could be very useful to experienced developers. A software pattern is a description or template for how to solve a problem that can be used in many different situations. It could be a programming best practices, a coding pattern, design pattern (Gang of Four), or architectural pattern.
 
 
 ## **Motivations**
