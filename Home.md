@@ -53,7 +53,7 @@
 ## **Guidelines to Contribute**
 
 * Feel free to contribute to our projects!
-* You may choose to provide your feedback through email or FAQ to improve our existing content.
+* You may choose to provide your feedback to improve our content either via emails to the group (or the creator) or via our FAQs or blog.
 * You may choose to enhance or to extend our existing codes
 * You may choose to add your own sample codes of a new software pattern.
 * You may choose to add or update document/text files in our repository.
