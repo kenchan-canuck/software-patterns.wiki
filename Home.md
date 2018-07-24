@@ -22,7 +22,7 @@
 * However, the creator of this repository recommends all the contributors to develop sample codes that are unique and more "sophisticated" than other simpler sample codes found on the Internet and eBooks. 
 * Sample codes that show a combination of at least a few coding patterns, coding style, and best practices tend to be valuable to many developers. 
 * With a bigger catalog of quality sample codes, many developers would be able to solve their problems faster and build their software faster and better as well. 
-* The benefit of code sharing is to put theory into practice. 
+* The benefit of code sharing is to put theories into practice. 
 * Sample codes often demonstrate the practicality of leveraging advanced programming linguistic features and common Software Patterns that can increase programming efficiency through code reuse and faster debugging. 
  
 
@@ -32,8 +32,8 @@
 * Many code samples use Generic Types and nested classes along with popular data structures to realize a variety of Software Patterns. 
 * Some of the sample software patterns are Inheritance, Composition, Association, Builder, Method Chaining, Anonymous Classes, Lambda Expression and Functional Interface, and Generic API. 
 * The experiments focus primarily on compiler-based languages (e.g. Java, Scala, C++) rather than interpreter-based languages (e.g. Python, Ruby) because there are more intricacies to pass compiler-checks with advance grammar.  
-* Also, compiler-based languages emphasize on early type check and static binding to reduce coding errors whereas interpreter-based languages (e.g. Python, Ruby, Javascript) emphasize on dynamic binding to reduce grammatical complexity and to catch coding errors at run-time. 
-* Nonetheless, there are no right or wrong answers in this topic. Instead of blindly following the herd (e.g. everyone uses python and it is hot), truly experienced software developers or architects simply needs to know what they need to accomplish and use the right tools to get the job done.  
+* Also, compiler-based languages emphasize on early type check and static binding to reduce coding errors whereas interpreter-based languages (e.g. Python, Ruby, Javascript) emphasize on dynamic binding to reduce grammatical complexity and to catch coding (logic) errors at run-time. 
+* Nonetheless, there are no right or wrong answers in this topic. Instead of blindly following the herd (e.g. everyone uses python and it is hot), truly experienced software developers or architects simply need to know what they need to accomplish and use the right tools to get the job done.  
 * Having said that, the author would like to leave the debate on the pros and cons of compiler-based versus interpreter-based languages to the open source community to explore.
 * These codes are by no means optimized. They should be used as personal programming references only. 
 * Although all the sample codes should be compilable and executable, a developer should not copy or cut and paste the code as is into his/her own code. 
@@ -66,7 +66,7 @@
 * Finally, the creator of this repository would like to share this set of sample codes with the open source community as a way to give back. 
 * However, he does not claim to be a guru in various programming languages. All the contributors shall neither be accountable nor be liable for any form of damage resulting from the use of these codes.
 * All the codes in this repository are and will always be under Apache 2.0 Open Source License.
-* Feel free check out the website and the GitHub wiki on a regular basis. 
+* Feel free to check out the website and the GitHub wiki on a regular basis. 
 * Most importantly, please contribute your code to this repository or answer other developers' questions on this wiki!
 
 * **Thank you!**
